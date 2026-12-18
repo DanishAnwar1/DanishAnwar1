@@ -10,14 +10,14 @@
 
 ## Hey 👋 What's up? I'm Danish
 
-**Software Engineer · Mobile App Developer** from Bahawalpur, Pakistan 🇵🇰
+**Software Engineer · Full Stack App Developer** from Bahawalpur, Pakistan 🇵🇰
 
-Mobile Application Developer specialising in **Flutter and Dart**, with hands-on experience building production-ready apps featuring real-time chat, live location and maps, payment integration, and Firebase / Supabase backends. I focus on clean, scalable architecture, performance, and polished user experience — and I have published and maintained a live app on Google Play.
+Building production-ready apps with real-time chat, live maps, payments, and Firebase / Supabase backends. I value clean architecture and polished UX, and I maintain a live app on Google Play.
 
 - 🔭 Currently advancing my expertise in **Advanced Flutter, Riverpod, BLoC** and modern app architecture
 - 🌱 Continuously sharpening my skills through production work and focused practice projects
 - 🎯 Focused on growing into a professional **Flutter Engineer** building high-quality, scalable products
-- 💼 Open to **junior Flutter / Mobile Developer** roles — Lahore, Islamabad & remote
+- 💼 Open to **Freelance Work / Remote / Onsite/ Hybrid**
 - 📍 Based in Bahawalpur, Pakistan · Open to relocation
 
 ---
@@ -26,7 +26,7 @@ Mobile Application Developer specialising in **Flutter and Dart**, with hands-on
 
 | Project | What it is |
 |---|---|
-| [**Quexxen**](https://play.google.com/store/apps/details?id=com.app.quexxen) | Secure video-calling app, live on Google Play — I tested, fixed, upgraded and republished it |
+| [**Quexxen**](https://play.google.com/store/apps/details?id=com.app.quexxen) | Secure video-calling app, live on Google Play — I tested, fixed, upgraded, and republished it |
 | **SAFAR** | Smart mobility / ride-sharing app — GPS matching, Maps navigation, fare bidding, in-app chat, SOS |
 | **Rasta** | Ride-hailing app — Firebase, push notifications (FCM) and real-time chat |
 
@@ -130,6 +130,5 @@ Mobile Application Developer specialising in **Flutter and Dart**, with hands-on
   <img src="https://img.shields.io/badge/WhatsApp-111111?style=for-the-badge&logo=whatsapp&logoColor=F59E0B" alt="WhatsApp"/>
 </a>
 <br/><br/>
-<sub>Paper · Ink · <b>Danish Amber</b> — one identity, everywhere. 🟠</sub>
 
 </div>
