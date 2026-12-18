@@ -70,14 +70,14 @@ Mobile Application Developer specialising in **Flutter and Dart**, with hands-on
 
 <table>
   <tr>
-    <td align="center" width="115"><img src="./assets/icons/illustrator.svg" height="44" alt="Adobe Illustrator"/><br/><sub><b>Illustrator</b></sub></td>
-    <td align="center" width="115"><img src="./assets/icons/photoshop.svg" height="44" alt="Adobe Photoshop"/><br/><sub><b>Photoshop</b></sub></td>
-    <td align="center" width="115"><img src="./assets/icons/canva.svg" height="44" alt="Canva"/><br/><sub><b>Canva</b></sub></td>
     <td align="center" width="115"><img src="./assets/icons/figma.svg" height="44" alt="Figma"/><br/><sub><b>Figma</b></sub></td>
     <td align="center" width="115"><img src="https://www.google.com/s2/favicons?domain=flutterflow.io&sz=128" height="44" alt="FlutterFlow"/><br/><sub><b>FlutterFlow</b></sub></td>
     <td align="center" width="115"><img src="https://www.google.com/s2/favicons?domain=stitch.withgoogle.com&sz=128" height="44" alt="Google Stitch"/><br/><sub><b>Google Stitch</b></sub></td>
-    <td align="center" width="115"><img src="./assets/icons/../photocraft.png" height="44" alt="PhotoCraft"/><br/><sub><b>PhotoCraft</b></sub></td>
-    <td align="center" width="115"><img src="./assets/icons/../vectorcraft.png" height="44" alt="VectorCraft"/><br/><sub><b>VectorCraft</b></sub></td>
+    <td align="center" width="115"><img src="./assets/photocraft.png" height="44" alt="PhotoCraft"/><br/><sub><b>PhotoCraft</b></sub></td>
+    <td align="center" width="115"><img src="./assets/vectorcraft.png" height="44" alt="VectorCraft"/><br/><sub><b>VectorCraft</b></sub></td>
+    <td align="center" width="115"><img src="./assets/icons/illustrator.svg" height="44" alt="Adobe Illustrator"/><br/><sub><b>Illustrator</b></sub></td>
+    <td align="center" width="115"><img src="./assets/icons/photoshop.svg" height="44" alt="Adobe Photoshop"/><br/><sub><b>Photoshop</b></sub></td>
+    <td align="center" width="115"><img src="./assets/icons/canva.svg" height="44" alt="Canva"/><br/><sub><b>Canva</b></sub></td>
   </tr>
 </table>
 
@@ -124,10 +124,6 @@ Mobile Application Developer specialising in **Flutter and Dart**, with hands-on
 &nbsp;
 <a href="mailto:danishanwar911@gmail.com">
   <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email"/>
-</a>
-&nbsp;
-<a href="tel:+923486147057">
-  <img src="https://img.shields.io/badge/Call-+92_348_6147057-111111?style=for-the-badge&logo=googlemessages&logoColor=F59E0B" alt="Phone"/>
 </a>
 &nbsp;
 <a href="https://wa.me/923486147057">
